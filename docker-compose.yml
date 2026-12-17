@@ -1,7 +1,7 @@
 #http
 services:
   app:
-    image: ghcr.io/mahn-ke/wallpapers-by-vincent:latest@sha256:33578bb9561cab78b5d1e4c3aa6854c02fa740442c0eda86f302f71705a9740a
+    image: ghcr.io/mahn-ke/wallpapers-by-vincent:latest@sha256:a4f74ba5fcfa29415e663344ae47626d0a802446b290f30d4ffd54a5fb3aab38
     restart: on-failure:5
     environment:
       - APP_ACCESS_TOKEN=${APP_ACCESS_TOKEN}
